@@ -9,7 +9,7 @@
 	- using GitHub pull requests, possibly [CriticMarkup](http://criticmarkup.com/users-guide.php)
 
 ## 3. Publishing
-- InDesign 
+- [[InDesign]] 
 	- ICML
 		- export to _InCopy_ format `.md` → `.icml` using **pandoc**: `pandoc -s -f markdown -t icml -o master-text.icml master-text.md`
 		- place the `master-text.icml` in a text frame
