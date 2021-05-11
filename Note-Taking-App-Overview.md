@@ -1,8 +1,3 @@
----
-title: Overview of Note-Taking Apps
-version: 1.0
----
-
 # Overview of Note-Taking Apps
 list of markdown-based apps for personal knowledge management (PKM), with wiki and/or journaling and todo functions.
 
