@@ -19,7 +19,7 @@
 		- update `.icml` in *document links* pane in InDesign
 	- Script
 		- alternatively place text file `master-text.md` directly and convert using a script: [markdown.jsx](https://github.com/melchiorb/indesign-scripts) (2011) or [markdownID](http://www.jongware.com/markdownid.html) (2012) {>> updating not as smooth? <<}
-- LaTeX
+- [[LaTeX]]
 	- use pandoc `.md` → `.pdf` – decent result for scientific papers "out of the box", *but typography looks like chinese cardboard box print of Latin letters :(*
 	- [ ] research pandoc adjustments in [Pandoc Documentation > Variables for Latex > Fonts](https://pandoc.org/MANUAL.html#fonts)
 
