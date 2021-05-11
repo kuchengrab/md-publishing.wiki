@@ -37,7 +37,7 @@ pause
 
 Now the content can be updated in InDesign:
 
-![](media\2021-05-11-00-22-23.png)
+![](media/2021-05-11-00-22-23.png)
 
 ### Run on Windows
 
