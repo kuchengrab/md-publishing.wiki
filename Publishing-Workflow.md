@@ -9,8 +9,9 @@
 	- using GitHub pull requests, possibly [CriticMarkup](http://criticmarkup.com/users-guide.php)
 
 ## 3. Publishing
-- [[InDesign]] 
+- InDesign
 	- ICML
+                - if using pandoc-citations, refer to [[→Zettlr to InDesign|Zettlr-to-InDesign-(md-to-icml)]]
 		- export to _InCopy_ format `.md` → `.icml` using **pandoc**: `pandoc -s -f markdown -t icml -o master-text.icml master-text.md`
 		- place the `master-text.icml` in a text frame
 		- edit automatically created styles in InDesign to change the presentation
