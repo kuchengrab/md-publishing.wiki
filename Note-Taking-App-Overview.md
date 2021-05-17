@@ -4,15 +4,14 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
 ## shortlist
 ### dendron
 - https://www.dendron.so/
--
-  > *The hierarchical note taking tool that grows as you do!*
+- > *The hierarchical note taking tool that grows as you do!*
   *Dendron is an open-source, local-first, markdown-based, note-taking tool built on top of VSCode.*
 - #opensource , #markdown , VScode, #zotero , #backlinks , #graph-view, #templates
 - emphasises a good naming scheme for notes (continually adapt through "refactoring"), e.g. `book.hooks-bell-feminism-is-for-everybody.notes`
 - for very advanced users/programmers (familiar with VScode)
   - but seems really advanced, thought-through and cool! 🤓
   - style can be adapted with CSS
-  - nice publishing functionality
+  - nice publishing functionality →[[Web-Publishing]]
 - most advanced open source tool, but considerable lerning curve
 
 
@@ -21,7 +20,9 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
 
   > *A Markdown Editor for the 21st century.*
 - #markdown , #tags , #id #opensource , #zotero , #pandoc , ui #4/5
-- (-) no backlinks, no graph view, no auto-suggest
+- (+) integration with pandoc & zotero (Better BibTeX references), auto-suggestion 
+    - cite directly in your markdown text by typing `@` and it auto-suggests your sources from your CSL library (exported from reference manager Zotero) like this: `[@authorSourceTitle1999, p. 123]`).
+- (-) no backlinks, no graph view, no auto-suggest for existing notes
   - zettlr doesn't use a database, therefore backlinks would have to be created for each note individually = slow, resource hungry
   - link = search
 - zettelkasten with ID-pattern ("raw" in text)
@@ -38,7 +39,6 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
     ```
 - (+) zettlr recognizes different kinds of tags, from YAML and hashtags
   - not compatible with nested tags
-- (+) integration with pandoc & zotero (Better BibTeX references)
 
 ### obsidian
 - https://obsidian.md/
@@ -121,9 +121,10 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
 - https://notable.app/ -- https://github.com/notable/notable
   > *The Markdown-based note-taking app that doesn't suck.*
 - #hierarchical (notebooks --> tags --> sub-tags)
-- #markdown , #tags , #tags-nestable , #YAML , #html elements
-- cool features: Multi-Note Editor, nested tags (but not compatible)
+- #markdown , #tags (nestable) , #YAML , #html elements
+- cool features: Multi-Note Editor, nested tags (but not always compatible)
   - (-) no auto-suggest of tags
+  - (-) not open source anymore
 - metadata and tags with #YAML , example:
     ```
     ---
@@ -155,7 +156,6 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
   > *Simple and Elegant Markdown Editor, focused on speed and usability.* 
 - #opensource, Linux, MacOS, Windows
 - markdown editor for focused writing
-
 
 ### typora
 - https://typora.io/

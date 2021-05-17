@@ -37,6 +37,7 @@
     - Jekyll
         - [digital-garden-jekyll-template](https://github.com/maximevaillancourt/digital-garden-jekyll-template)
         - [simply-jekyll Theme](https://simply-jekyll.netlify.app/posts/introduction-to-simply-jekyll)
+        - [just-the-docs](https://github.com/pmarsceill/just-the-docs)
     - Middleman, Hexo, Hugo, Pelican
 
 ## References
