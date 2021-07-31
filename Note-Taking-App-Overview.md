@@ -46,7 +46,7 @@ list of markdown-based apps for personal knowledge management (PKM), with wiki a
   *Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.*
 - workspaces (notebooks), #tags , #graph-view , #backlinks , #proprietary
 - optional: zettelkasten-id, journaling, `[[Wiki-Links]]` etc.
-- sleek UI #5/5
+- sleek UI 5/5
 - possible to use folders (which have no impact on internal links), support for nested tags (e.g. `Berlin/Alexanderplatz`) 
 - judgement: looks very good, very functional. unfortunately not open source
 
