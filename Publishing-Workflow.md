@@ -12,7 +12,7 @@
 - InDesign
 	- ICML
 		- if using pandoc-citations, refer to [[→Zettlr to InDesign|Zettlr-to-InDesign-(md-to-icml)]]
-		- export to _InCopy_ format `.md` → `.icml` using **pandoc**: `pandoc -s -f markdown -t icml -o master-text.icml master-text.md`
+		- export to _InCopy_ format `.md` → `.icml` using [[Pandoc]]: `pandoc -s -f markdown -t icml -o master-text.icml master-text.md`
 		- place the `master-text.icml` in a text frame
 		- edit automatically created styles in InDesign to change the presentation
 		- make all corrections in the text through original `.md`, replace `.icml` converting again through pandoc (replace) {>> can this be automated with a script? <<}
@@ -20,7 +20,8 @@
 	- Script
 		- alternatively place text file `master-text.md` directly and convert using a script: [markdown.jsx](https://github.com/melchiorb/indesign-scripts) (2011) or [markdownID](http://www.jongware.com/markdownid.html) (2012) {>> updating not as smooth? <<}
 - [[LaTeX]]
-	- use pandoc `.md` → `.pdf` – decent result for scientific papers "out of the box", *but typography looks like chinese cardboard box print of Latin letters :(*
+	- use pandoc `.md` → `.pdf` – decent result for scientific papers "out of the box", but typography looks a bit this: 🙁 ![](media\Screenshot_2021-07-31_124311.jpg)
+
 	- [ ] research pandoc adjustments in [Pandoc Documentation > Variables for Latex > Fonts](https://pandoc.org/MANUAL.html#fonts)
 
 
