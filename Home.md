@@ -12,4 +12,4 @@ Welcome to the md-publishing wiki!
 - How to publish markdown content to the web, be it in the form of a linear book or a relational wiki.
 
 ## General Resources
-- [Git for Academics (Youtube) – 11:57 min](https://www.youtube.com/watch?v=PBRmtABqC9U)
+- [Git for Academics (Youtube) – 11:57 min](https://www.youtube.com/watch?v=PBRmtABqC9U) 
