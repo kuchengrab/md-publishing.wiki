@@ -6,6 +6,7 @@ Welcome to the md-publishing wiki!
 [[Publishing Workflow]] (to print/PDF)
 - Overview of how to get from a markdown manuscript (with BibTeX/pandoc citations, like `[@authorBookTitle1999]`) to a publishable PDF.
 - [[Zettlr to InDesign (md to icml)]] more specifically: How to get from a zettlr manuscript to an updatable Text file for InDesign (_InCopy_-XML-format `.icml`).
+- [[PDF Formats]]
 
 [[Web-Publishing]]
 - How to publish markdown content to the web, be it in the form of a linear book or a relational wiki.
