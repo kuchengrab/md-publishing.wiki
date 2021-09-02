@@ -1,7 +1,5 @@
 Welcome to the md-publishing wiki!
 
-ABCD-- textzeile lokal.
-
 [[Note-Taking App Overview]] 
 - Overview of different markdown-based writing and note-taking apps, with Dendron, zettlr and obsidian in the [[shortlist|Note-Taking-App-Overview#shortlist]].
 
