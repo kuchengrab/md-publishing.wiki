@@ -1,5 +1,7 @@
 Welcome to the md-publishing wiki!
 
+<!-- DEF-text-github -->
+
 [[Note-Taking App Overview]] 
 - Overview of different markdown-based writing and note-taking apps, with Dendron, zettlr and obsidian in the [[shortlist|Note-Taking-App-Overview#shortlist]].
 
